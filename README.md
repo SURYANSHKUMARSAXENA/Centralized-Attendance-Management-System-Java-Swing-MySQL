@@ -92,7 +92,6 @@ PRO/
 │       │   └── LoginFrame.java
 │       └── modules/
 │           ├── admin/
-│           │   ├── AdminDashboard.java
 │           │   ├── AddStudentFrame.java
 │           │   └── AddFacultyFrame.java
 │           ├── faculty/
@@ -169,7 +168,7 @@ PRO/
 - Advanced analytics and reporting
 
 ## Author
-root
+Suryansh Kumar Saxena
 
 ## License
 This project is provided as-is for educational purposes.
